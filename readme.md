@@ -1,6 +1,6 @@
-# Whale Freya — Fractal Forge
+# whale freya — fractal forge
 
-A real-time Mandelbrot/Julia fractal explorer: smooth zoom, pan, 4 color palettes, up to 800 iterations and a dedicated Julia mode. Pure canvas, zero dependencies.
+a real-time mandelbrot/julia fractal explorer: smooth zoom, pan, 4 color palettes, up to 800 iterations and a dedicated julia mode. pure canvas, zero dependencies.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A real-time Mandelbrot/Julia fractal explorer: smooth zoom, pan, 4 color palette
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/whale-freya/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/whale-freya/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A real-time Mandelbrot/Julia fractal explorer: smooth zoom, pan, 4 color palette
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Mandelbrot and Julia set rendering
-- Smooth scroll zoom and drag pan
+- mandelbrot and julia set rendering
+- smooth scroll zoom and drag pan
 - 4 hand-tuned color palettes
-- Up to 800 max iterations
-- Click-to-center navigation
-- English/German interface
+- up to 800 max iterations
+- click-to-center navigation
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/whale-freya.git
@@ -40,26 +40,26 @@ cd whale-freya
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Whale Freya — Fractal Forge
+### whale freya — fractal forge
 
-Ein Echtzeit-Mandelbrot-/Julia-Fraktal-Explorer: sanftes Zoomen, Schwenken, 4 Farbpaletten, bis zu 800 Iterationen und ein eigener Julia-Modus. Reines Canvas, keine Abhängigkeiten.
+ein echtzeit-mandelbrot-/julia-fraktal-explorer: sanftes zoomen, schwenken, 4 farbpaletten, bis zu 800 iterationen und ein eigener julia-modus. reines canvas, keine abhängigkeiten.
 
-### Funktionen
+### funktionen
 
-- Mandelbrot- und Julia-Mengen-Rendering
-- Sanftes Scroll-Zoom und Zieh-Schwenken
-- 4 handgestimmte Farbpaletten
-- Bis zu 800 Iterationen
-- Klick-zum-Zentrieren-Navigation
-- Englische/deutsche Oberfläche
+- mandelbrot- und julia-mengen-rendering
+- sanftes scroll-zoom und zieh-schwenken
+- 4 handgestimmte farbpaletten
+- bis zu 800 iterationen
+- klick-zum-zentrieren-navigation
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/whale-freya.git
@@ -67,18 +67,14 @@ cd whale-freya
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
